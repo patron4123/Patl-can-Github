@@ -40,5 +40,26 @@
         "description": "FilmMakinesi (hdfilmcehennemi.mobile) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/FilmMakinesi2.cs3",
         "name": "FilmMakinesi2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
+        "fileHash": "sha256-bfe64f9dadbae07040f8983a8101d39fe2e003cc152d0b7a7a8462d78af32369",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/Patl-can-Github",
+        "fileSize": 132547,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "PATLICAN TV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FullHDCehenemi",
+        "description": "FullHDCehenemi (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/FullHDCehenemi.cs3",
+        "name": "FullHDCehenemi"
     }
 ]
