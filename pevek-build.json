@@ -1,9 +1,10 @@
 {
-  "builtAt": "2026-12-15T09:38:00.269Z",
+  "builtAt": "2026-12-15T09:50:50.503Z",
   "repo": "patron4123/Patl-can-Github",
-  "sites": 4,
+  "sites": 5,
   "bundles": 0,
   "cloudstreamModules": [
+    "CanakTV",
     "FilmMakinesi",
     "FilmCehennemi",
     "FullHDCehenemi",

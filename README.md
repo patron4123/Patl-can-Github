@@ -10,6 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/patron4123/Pat
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/manifest.json`
 
 ## Siteler
+- **Çanak TV** — https://www.canaktv.com
 - **FilmMakinesi** — https://filmmakinesi.to
 - **FilmCehennemi** — https://hdfilmcehennemi.mobile
 - **FullHDCehenemi** — https://www.fullhdfilmizlesene.now
