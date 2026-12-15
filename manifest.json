@@ -1,5 +1,5 @@
 {
-  "name": "PATLİCAN TV",
+  "name": "PATLICAN TV",
   "version": "2026.12.15",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
   "author": "PATLICAN TV",
@@ -39,6 +39,28 @@
       "filename": "providers/filmmakinesi2.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.mobile&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "fullhdcehenemi",
+      "name": "FullHDCehenemi",
+      "description": "fullhdfilmizlesene.now — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "PATLICAN TV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fullhdcehenemi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
       "contentLanguage": [
         "tr"
       ],

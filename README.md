@@ -1,4 +1,4 @@
-# PATLİCAN TV
+# PATLICAN TV
 
 Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri
 
@@ -12,4 +12,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 ## Siteler
 - **FilmMakinesi** — https://filmmakinesi.to
 - **FilmMakinesi** — https://hdfilmcehennemi.mobile
+- **FullHDCehenemi** — https://www.fullhdfilmizlesene.now
 

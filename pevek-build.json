@@ -1,12 +1,13 @@
 {
-  "builtAt": "2026-12-15T08:12:57.789Z",
+  "builtAt": "2026-12-15T08:20:36.599Z",
   "repo": "patron4123/Patl-can-Github",
-  "sites": 2,
+  "sites": 3,
   "bundles": 0,
   "cloudstreamModules": [
     "FilmMakinesi",
-    "FilmMakinesi2"
+    "FilmMakinesi2",
+    "FullHDCehenemi"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 3,
   "errors": []
 }
