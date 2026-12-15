@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama/?s={query}",
