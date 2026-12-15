@@ -14,5 +14,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 - **FilmCehennemi** — https://hdfilmcehennemi.mobile
 - **FullHDCehenemi** — https://www.fullhdfilmizlesene.now
 - **JetFilmİzle** — https://jetfilmizle.eu
-- **Taraftarium24** — https://taraftarium724.tv
 
