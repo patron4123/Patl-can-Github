@@ -13,4 +13,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - FilmCehennemi — https://hdfilmcehennemi.mobile
 - FilmMakinesi — https://filmmakinesi.to
 - FullHDCehenemi — https://www.fullhdfilmizlesene.now
-- FullHDFilmizlesene — https://jetfilmizle.eu
+- JetFilmİzle — https://jetfilmizle.eu
