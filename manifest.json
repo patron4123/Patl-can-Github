@@ -28,9 +28,9 @@
     },
     {
       "id": "filmmakinesi2",
-      "name": "FilmMakinesi",
+      "name": "FilmCehennemi",
       "description": "hdfilmcehennemi.mobile — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.2",
       "author": "PATLICAN TV",
       "supportedTypes": [
         "movie",

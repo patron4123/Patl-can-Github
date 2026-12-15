@@ -11,6 +11,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123
 
 ## Siteler
 - **FilmMakinesi** — https://filmmakinesi.to
-- **FilmMakinesi** — https://hdfilmcehennemi.mobile
+- **FilmCehennemi** — https://hdfilmcehennemi.mobile
 - **FullHDCehenemi** — https://www.fullhdfilmizlesene.now
 
