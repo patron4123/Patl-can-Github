@@ -1,4 +1,4 @@
-# PATLİCAN TV
+# PATLICAN TV
 
 Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; GitHub Actions her değişiklikte CloudStream ve Nuvio eklentilerini `builds` dalına derler.
 
@@ -9,6 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/manifest.json`
 
-## Siteler (2)
+## Siteler (3)
 - FilmMakinesi — https://filmmakinesi.to
 - FilmMakinesi — https://hdfilmcehennemi.mobile
+- FullHDCehenemi — https://www.fullhdfilmizlesene.now
