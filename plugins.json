@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.mobile&sz=128",
+        "fileHash": "sha256-2e6be9dcbbb27dfbb5ab5a75e98f21327eac1d2e22ea1d15dff170aeaf8895cc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/Patl-can-Github",
+        "fileSize": 132723,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "PATLICAN TV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12002,
+        "internalName": "FilmCehennemi",
+        "description": "FilmCehennemi (hdfilmcehennemi.mobile) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/FilmCehennemi.cs3",
+        "name": "FilmCehennemi"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
         "fileHash": "sha256-0d0877a41467f682a9aa052185d050dff8009b0e1cd4f2e852a0d73457357945",
         "apiVersion": 1,
@@ -21,27 +42,6 @@
         "name": "FilmMakinesi"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.mobile&sz=128",
-        "fileHash": "sha256-1f9074a804bda3525c10d721567ecd8d0d147c1c3733d38011c567abbac0fa5d",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/patron4123/Patl-can-Github",
-        "fileSize": 132739,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "PATLICAN TV"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "version": 12001,
-        "internalName": "FilmMakinesi2",
-        "description": "FilmMakinesi (hdfilmcehennemi.mobile) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/FilmMakinesi2.cs3",
-        "name": "FilmMakinesi2"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
         "fileHash": "sha256-bfe64f9dadbae07040f8983a8101d39fe2e003cc152d0b7a7a8462d78af32369",
         "apiVersion": 1,
@@ -61,5 +61,26 @@
         "description": "FullHDCehenemi (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/FullHDCehenemi.cs3",
         "name": "FullHDCehenemi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.eu&sz=128",
+        "fileHash": "sha256-3339a02508f7488ab4556f5523f7a79612a18c0a898c2f4ecdfea83979b75bc5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/Patl-can-Github",
+        "fileSize": 132967,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "PATLICAN TV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12002,
+        "internalName": "JetFilmIzle",
+        "description": "JetFilm\u0130zle (jetfilmizle.eu) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/JetFilmIzle.cs3",
+        "name": "JetFilmIzle"
     }
 ]
