@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "filmmakinesi2",
-  "name": "FilmMakinesi",
+  "name": "FilmCehennemi",
   "mainUrl": "https://hdfilmcehennemi.mobile",
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/dizi-arsivi || {mainUrl}/film-arsivi",

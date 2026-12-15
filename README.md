@@ -10,6 +10,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/manifest.json`
 
 ## Siteler (3)
+- FilmCehennemi — https://hdfilmcehennemi.mobile
 - FilmMakinesi — https://filmmakinesi.to
-- FilmMakinesi — https://hdfilmcehennemi.mobile
 - FullHDCehenemi — https://www.fullhdfilmizlesene.now
