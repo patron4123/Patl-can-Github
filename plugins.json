@@ -1,5 +1,25 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=canaktv.com&sz=128",
+        "fileHash": "sha256-de31931ce68bf1131b4810b83e591bf638648511bb595497e97e009b1ea8b44e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/Patl-can-Github",
+        "fileSize": 132408,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "PATLICAN TV"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 12001,
+        "internalName": "CanakTV",
+        "description": "\u00c7anak TV (canaktv.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/CanakTV.cs3",
+        "name": "CanakTV"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.mobile&sz=128",
         "fileHash": "sha256-2e6be9dcbbb27dfbb5ab5a75e98f21327eac1d2e22ea1d15dff170aeaf8895cc",
         "apiVersion": 1,
