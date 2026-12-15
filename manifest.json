@@ -69,6 +69,28 @@
         "mp4"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "fullhdfilmizlesene",
+      "name": "JetFilmİzle",
+      "description": "jetfilmizle.eu — Pêvek ile üretildi",
+      "version": "12.0.2",
+      "author": "PATLICAN TV",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fullhdfilmizlesene.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=jetfilmizle.eu&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
     }
   ]
 }
