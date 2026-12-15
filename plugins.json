@@ -19,5 +19,26 @@
         "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/FilmMakinesi.cs3",
         "name": "FilmMakinesi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.mobile&sz=128",
+        "fileHash": "sha256-1f9074a804bda3525c10d721567ecd8d0d147c1c3733d38011c567abbac0fa5d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/patron4123/Patl-can-Github",
+        "fileSize": 132739,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "PATLICAN TV"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FilmMakinesi2",
+        "description": "FilmMakinesi (hdfilmcehennemi.mobile) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/FilmMakinesi2.cs3",
+        "name": "FilmMakinesi2"
     }
 ]
