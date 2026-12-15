@@ -9,7 +9,8 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/patron4123/Patl-can-Github/builds/manifest.json`
 
-## Siteler (3)
+## Siteler (4)
 - FilmCehennemi — https://hdfilmcehennemi.mobile
 - FilmMakinesi — https://filmmakinesi.to
 - FullHDCehenemi — https://www.fullhdfilmizlesene.now
+- FullHDFilmizlesene — https://jetfilmizle.eu
